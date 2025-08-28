@@ -1,5 +1,4 @@
-import PromptSync from "promp
-t-sync";
+import PromptSync from "prompt-sync";
 const prompt = PromptSync();
 
 const n = Number()
